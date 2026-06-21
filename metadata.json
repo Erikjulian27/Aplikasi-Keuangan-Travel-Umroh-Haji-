@@ -1,0 +1,6 @@
+{
+  "name": "Data Engineer Keuangan Umroh & Wisata",
+  "description": "Sistem Data Engineer Keuangan Biro Jasa Umroh dan Perjalanan Wisata berdasarkan SAK ETAP dengan integrasi Paper.id dan analisis arus kas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
